@@ -1,0 +1,117 @@
+[
+    (
+        name: "cosmic-office",
+        icon: "folder-symbolic",
+        filter: Categories(
+            categories: [
+                "Office",
+            ],
+            exclude: [
+                "discord",
+                "kitty",
+            ],
+            include: [
+                "org.gnome.Totem",
+                "org.gnome.eog",
+                "simple-scan",
+                "thunderbird",
+                "gimp",
+            ],
+        ),
+    ),
+    (
+        name: "cosmic-system",
+        icon: "folder-symbolic",
+        filter: Categories(
+            categories: [
+                "System",
+            ],
+            exclude: [
+                "com.system76.CosmicStore",
+                "kitty",
+            ],
+            include: [
+                "gnome-language-selector",
+                "im-config",
+                "org.freedesktop.IBus.Setup",
+                "system76-driver",
+                "vkcubepp",
+                "vkcube",
+                "nwg-displays",
+                "org.pulseaudio.pavucontrol",
+                "qt6ct",
+                "com.system76.CosmicTerm",
+                "com.system76.CosmicSettings",
+                "com.system76.CosmicFiles",
+                "nwg-look",
+                "qvidcap",
+                "qv4l2",
+                "nvidia-settings",
+            ],
+        ),
+    ),
+    (
+        name: "cosmic-utilities",
+        icon: "folder-symbolic",
+        filter: Categories(
+            categories: [
+                "Utility",
+            ],
+            exclude: [
+                "com.system76.CosmicFiles",
+                "dev.zed.Zed",
+            ],
+            include: [
+                "nm-connection-editor",
+                "com.system76.CosmicViewer",
+                "dev.lemmy.swash",
+                "kitty",
+                "com.interversehq.qView",
+                "dev.noctalia.Noctalia",
+                "com.system76.CosmicPlayer",
+                "org.gnome.Meld",
+                "firefox",
+                "com.system76.CosmicEdit",
+                "mpv",
+                "friture",
+            ],
+        ),
+    ),
+    (
+        name: "Games",
+        icon: "folder-symbolic",
+        filter: AppIds([
+            "steam",
+            "Bongo Cat",
+            "discord",
+            "discord-canary",
+            "discord-ptb",
+            "com.obsproject.Studio",
+        ]),
+    ),
+    (
+        name: "Development",
+        icon: "folder-symbolic",
+        filter: AppIds([
+            "aseprite",
+            "org.godotengine.Godot",
+            "org.inkscape.Inkscape",
+            "dev.zed.Zed",
+            "cmake-gui",
+            "spotify-launcher",
+            "blender",
+        ]),
+    ),
+    (
+        name: "Music",
+        icon: "folder-symbolic",
+        filter: AppIds([
+            "org.rncbc.qpwgraph",
+            "Surge-XT-FX",
+            "Surge-XT",
+            "org.rncbc.qtractor",
+            "lmms",
+            "ardour9",
+        ]),
+    ),
+]

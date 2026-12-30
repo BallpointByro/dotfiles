@@ -1,0 +1,13 @@
+{
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "slash",
+    ): ToggleSticky,
+    (
+        modifiers: [
+            Super,
+        ],
+    ): System(WorkspaceOverview),
+}
